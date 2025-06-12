@@ -1,0 +1,7 @@
+timestamp,category,item,quantity,price,total
+2025-05-01 16 : 42 : 06,Food,Breakfast,2,30.0,60.0
+2025-05-01 16 : 42 : 22,Food,Lunch,3,120.0,360.0
+2025-05-03 12 : 42 : 28,Food,Chips,2,10.0,20.0
+2025-05-03 12 : 43 : 51,Drinks,Pepsi,2,15.0,30.0
+2025-06-12 21 : 59 : 31,Food,Meat,1,360.0,360.0
+2025-06-12 22:09:18,Food,Chicken,1,200.0,200.0
